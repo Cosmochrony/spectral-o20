@@ -155,8 +155,9 @@ A Dynamical Selection Criterion for the Capacity Exponent\\[0.5ex]
     This criterion is formulated conditionally on two hypotheses:
     that $\sigma_{\mathrm{pair}}^{\mathrm{can}}(n)$ is a monotone
     function of an effective fibre-level amplitude~[H1], and that this
-    amplitude inherits a saturation bound from the Born--Infeld
-    constraint~[H2].
+    amplitude obeys the modal envelope
+    $A_n^{\max}=c_{\mathrm{BI}}/\sqrt{\lambda_n}$, conditional on [A-cap]
+    and on a second-order oscillatory sector~[H2].
     Under these hypotheses, the admissible range of exponents is shown
     to arise from a purely structural condition on the cascade dynamics.
 
@@ -167,8 +168,8 @@ A Dynamical Selection Criterion for the Capacity Exponent\\[0.5ex]
     canonical normalisation of O19 is not established as pipeline independent (O19 Open Problem~7.2).
     The persistence criterion provides a structural mechanism capable
     of selecting a finite admissible interval of exponents.
-    The derivation of the saturation threshold itself from the underlying
-    Born--Infeld dynamics remains an open problem, identified explicitly
+    The derivation of the saturation threshold itself from [A-cap]
+    together with a supplied second-order sector remains an open problem, identified explicitly
     in Section~\ref{sec:open}.
 
     The paper is organised as follows.
@@ -232,7 +233,7 @@ A Dynamical Selection Criterion for the Capacity Exponent\\[0.5ex]
       The cascade index $n$ is not itself a spectral parameter.
       However, the observed power-law regime is empirically consistent with
       an effective spectral scale $\lambda_n$ governing the admissibility
-      envelope, in the sense that the Born--Infeld bound
+      envelope, in the sense that the modal envelope
       $A_n^{\max} \sim c_{\mathrm{BI}} / \sqrt{\lambda_n}$ can be expressed as a
       function of the cascade rank $n$ (up to monotone reparametrisation);
       see Hypothesis~\ref{hyp:H2} and Remark~\ref{rem:hyp-status}.
@@ -591,7 +592,8 @@ A Dynamical Selection Criterion for the Capacity Exponent\\[0.5ex]
       relaxation-cascade line~\cite{Beau2026a5}: for an oscillatory mode of
       frequency $\sqrt{\lambda_n}$, the capacity bound of axiom [A-cap]
       of~\cite{Beau2026c} applied to the modal rate gives
-      $A_n \sqrt{\lambda_n} \leq c_{\mathrm{BI}}$.
+      $A_n \sqrt{\lambda_n}\,\|\psi_n\|_\infty \leq c_{\mathrm{BI}}$, which reduces to
+      the envelope when $\|\psi_n\|_\infty = 1$.
       The envelope is therefore conditional on [A-cap] and on the existence
       of a second-order oscillatory sector; neither is derived
       in~\cite{Beau2026c}, whose relaxation flow is first order (a mode of amplitude $A_n$ then has rate
@@ -615,8 +617,8 @@ A Dynamical Selection Criterion for the Capacity Exponent\\[0.5ex]
       invariant under admissible normalisations of the pipeline; that invariance is O19
       Open Problem~7.2, not a result.
       A saturating amplitude is the only structural quantity exhibiting
-      comparable monotone depletion behaviour under the Born--Infeld
-      constraint.
+      comparable monotone depletion behaviour under the rate bound
+      [A-cap].
       Hypothesis~\ref{hyp:H1} asserts that these two depletion processes
       are identified; deriving this identification from first principles
       is Open Problem~\ref{op:H1-derivation}.
@@ -801,11 +803,12 @@ A Dynamical Selection Criterion for the Capacity Exponent\\[0.5ex]
         $A_n^{\mathrm{fib}}$.
         This identification --- between the rank increment of the
         Gram--Schmidt span and a saturating amplitude variable inheriting
-        the Born--Infeld bound --- is the missing structural link between
+        the modal envelope of Hypothesis~\ref{hyp:H2} --- is the missing structural link between
         the spectral pipeline and the admissibility structure.
-        Establishing it would promote both hypotheses to derived results and
-        render the persistence criterion a theorem rather than a conditional
-        proposition.
+        Establishing it would promote Hypothesis~\ref{hyp:H1} to a derived
+        result; Hypothesis~\ref{hyp:H2} would further require a supplied
+        second-order sector, after which the persistence criterion would be a
+        theorem rather than a conditional proposition.
       \end{openproblem}
 
       \begin{openproblem}[Large-$q$ behaviour of the canonical window]

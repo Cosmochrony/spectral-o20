@@ -232,7 +232,7 @@ A major feature of O20 is that it separates clearly:
 - the interpretation of
   \(\sigma_{\mathrm{pair}}^{\mathrm{can}}(n)\)
   as a monotone image of a fibre-level amplitude
-- the inheritance of a Born–Infeld saturation threshold at the fibre level
+- the rank-dependent threshold profile \(\sigma_{\mathrm{BI}}(n)\) at the fibre level
 
 ## Open problems
 
@@ -327,8 +327,8 @@ The pair observable is now:
 The main remaining questions are now:
 
 1. **Intrinsic derivation of \(\sigma_{\mathrm{BI}}\)**  
-   Derive the saturation threshold directly from the Born–Infeld constraint
-   and substrate dynamics
+   Derive \(\sigma_{\mathrm{BI}}(n)\) from [A-cap] together with a supplied
+   second-order sector
 
 2. **Derivation of the monotone amplitude correspondence**  
    Prove the link between Gram–Schmidt redundancy growth and a fibre-level
