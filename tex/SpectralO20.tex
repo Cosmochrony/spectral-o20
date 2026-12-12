@@ -32,7 +32,7 @@ A Dynamical Selection Criterion for the Capacity Exponent\\[0.5ex]
 \large O20 --- Spectral Admissibility Sub-programme}
 \author{J.~Beau\\[0.5ex]
 \small Independent Researcher}
-\date{2026\\Version 1.18.1}
+\date{2026\\Version 1.19}
 
 \begin{document}
 
@@ -47,23 +47,24 @@ A Dynamical Selection Criterion for the Capacity Exponent\\[0.5ex]
     conditional upper bound and refutes the reciprocal equality under its own premises.
     The present paper proposes a \emph{projective persistence criterion}:
     a fibre $\{c, q-c\}$ is physically admissible if and only if the
-    canonical observable reaches a Born--Infeld saturation threshold
-    $\sigma_{\mathrm{BI}}$ within the effective cascade window
+    canonical observable reaches a rank-dependent saturation threshold
+    $\sigma_{\mathrm{BI}}(n)$ within the effective cascade window
     $[n_0, n_1]$ defined by the pre-saturation regime.
     Under two structural hypotheses --- that
     $\sigma_{\mathrm{pair}}^{\mathrm{can}}(n)$ is a monotone function of
     an effective fibre-level amplitude~[H1], and that this amplitude
-    inherits the Born--Infeld saturation bound
-    $A_n^{\max} = c_{\mathrm{BI}}/\sqrt{\lambda_n}$~[H2] --- the persistence
+    obeys the modal envelope
+    $A_n^{\max} = c_{\mathrm{BI}}/\sqrt{\lambda_n}$, itself conditional on the capacity axiom [A-cap] and on a
+    second-order oscillatory sector~[H2] --- and for a threshold profile non-decreasing on the window, the persistence
     condition is equivalent to
     $\delta_{\mathrm{pair}} \in [\delta_{\min}, \delta_{\max}]$,
-    where the endpoints depend on the fitted amplitude $C$, $\sigma_{\mathrm{BI}}$,
-    $n_0$, and $n_1$.
+    where the endpoints depend on the fitted amplitude $C$, on $\sigma_{\mathrm{BI}}$ at the two window ends,
+    and on $n_0$ and $n_1$.
     The symbolic crossing interval does not fix its numerical endpoints to $7.4$ and $10.6$.
     Those numbers remain historical benchmarks, not consequences of the persistence template.
     A supplied pair exponent near $7.44$ can be compared with that range but does not select it.
-    The intrinsic derivation of $\sigma_{\mathrm{BI}}$ from the
-    Born--Infeld constraint $|\partial_t \chi_v| \leq c_{\mathrm{BI}}$ is
+    The intrinsic derivation of $\sigma_{\mathrm{BI}}(n)$ from the
+    capacity axiom [A-cap] is
     identified as the central open problem of the programme.
     \textbf{Interpretive outlook.}
     Threshold-crossing algebra organises a conditional persistence model; it does not select a
@@ -124,7 +125,8 @@ A Dynamical Selection Criterion for the Capacity Exponent\\[0.5ex]
     its toy model, derived the equality of the raw exponents (on the real pipeline
     $\delta_{q-c} = \delta_c$ for the exact block observable follows from O16's conjugate-block
     identity); O18~\cite{Beau2026a22} establishes the parity invariance of
-    the Born--Infeld candidate action~\cite{Beau2026c} as a covariance of the response family and states
+    the Born--Infeld-type scalar-gradient action it adopts (not the gauge-field candidate of~\cite{Beau2026c}) as a
+    covariance of the response family and states
     the identification of the pair $\{c, q-c\}$ with a fibre of $\Pi$ as an open problem,
     so the pairing keeps the status of a structurally motivated hypothesis.
     O19~\cite{Beau2026a23} proposes a case-dependent canonical normalisation intended to
@@ -566,9 +568,9 @@ A Dynamical Selection Criterion for the Capacity Exponent\\[0.5ex]
       [A-cap] of~\cite{Beau2026c} and
       $\lambda_n$ is the effective spectral parameter at cascade rank~$n$.
       Saturation occurs at $A_n^{\mathrm{fib}} = A_n^{\max}$, defining
-      an intrinsic threshold
+      a rank-dependent threshold profile
       \[
-        \sigma_{\mathrm{BI}}
+        \sigma_{\mathrm{BI}}(n)
         \;:=\; \Phi\!\left(A_n^{\max}\right).
       \]
     \end{hypothesis}
@@ -592,11 +594,16 @@ A Dynamical Selection Criterion for the Capacity Exponent\\[0.5ex]
       $A_n \sqrt{\lambda_n} \leq c_{\mathrm{BI}}$.
       The envelope is therefore conditional on [A-cap] and on the existence
       of a second-order oscillatory sector; neither is derived
-      in~\cite{Beau2026c}.
+      in~\cite{Beau2026c}, whose relaxation flow is first order (a mode of amplitude $A_n$ then has rate
+      $\lambda_n A_n$).
+      Even for an oscillatory mode, the envelope is sufficient but not necessary for [A-cap] when the eigenvector is
+      $\ell^2$-normalised, and for a superposition [A-cap] bounds the total per-node rate, not each modal amplitude.
       The extension from modal amplitudes to fibre-level composite
-      observables is the missing link; $\sigma_{\mathrm{BI}}$ is therefore
+      observables is the missing link; $\sigma_{\mathrm{BI}}(n)$ is therefore
       not yet an explicit function of $(c_{\mathrm{BI}}, \lambda_c,
       \lambda_{q-c})$.
+      Since $A_n^{\max}$ depends on $n$ through $\lambda_n$, so does $\sigma_{\mathrm{BI}}$: it is a profile on the
+      cascade window, not a constant.
     \end{remark}
 
     \begin{remark}[Motivation for Hypothesis~\ref{hyp:H1}]
@@ -621,43 +628,51 @@ A Dynamical Selection Criterion for the Capacity Exponent\\[0.5ex]
       and~\textup{\ref{hyp:H2}}, let
       $\sigma_{\mathrm{pair}}^{\mathrm{can}}(n) \sim
       C n^{-\delta_{\mathrm{pair}}}$ on the pre-saturation window
-      $[n_0, n_1]$.
-      The fibre $\{c, q-c\}$ is projectively persistent if and only if
-      the canonical observable reaches the Born--Infeld threshold
-      $\sigma_{\mathrm{BI}}$ within the effective cascade window
+      $[n_0, n_1]$, with $1 < n_0 < n_1$, $\delta_{\mathrm{pair}} > 0$ and $\sigma_{\mathrm{BI}}(n) > 0$.
+      The fibre $\{c, q-c\}$ is called projectively persistent if
+      the canonical observable reaches the threshold profile
+      $\sigma_{\mathrm{BI}}(n)$ within the effective cascade window
       $[n_0, n_1]$ defined by the pre-saturation regime:
       \[
         \exists\; n^* \in [n_0, n_1] :
         \quad
-        \sigma_{\mathrm{pair}}^{\mathrm{can}}(n^*) = \sigma_{\mathrm{BI}}.
+        \sigma_{\mathrm{pair}}^{\mathrm{can}}(n^*) = \sigma_{\mathrm{BI}}(n^*).
       \]
-      Under the power-law ansatz (an input for the uncorrected pair observable), $n^*$ is
-      explicit:
-      \[
-        n^*(\delta_{\mathrm{pair}})
-        = \left(\frac{C}{\sigma_{\mathrm{BI}}}\right)^{1/\delta_{\mathrm{pair}}},
-      \]
-      and the persistence condition is equivalent to
+      Under the power-law ansatz (an input for the uncorrected pair observable), with $n$ treated as continuous and
+      $\sigma_{\mathrm{BI}}(n)$ continuous and non-decreasing on $[n_0, n_1]$ (equivalently, $\Phi$ being decreasing,
+      $A_n^{\max}$ non-increasing, i.e.\ $\lambda_n$ non-decreasing), a crossing rank is unique when it exists, and the
+      persistence condition is equivalent to
       \[
         \delta_{\mathrm{pair}}
         \;\in\;
         \left[
-          \frac{\log(C/\sigma_{\mathrm{BI}})}{\log n_1},\;
-          \frac{\log(C/\sigma_{\mathrm{BI}})}{\log n_0}
+          \frac{\log\bigl(C/\sigma_{\mathrm{BI}}(n_1)\bigr)}{\log n_1},\;
+          \frac{\log\bigl(C/\sigma_{\mathrm{BI}}(n_0)\bigr)}{\log n_0}
         \right]
-        \;=:\; [\delta_{\min}, \delta_{\max}].
+        \;=:\; [\delta_{\min}, \delta_{\max}],
       \]
+      which may be empty.
+      If $\sigma_{\mathrm{BI}}$ is constant on the window, $n^*$ is explicit:
+      \[
+        n^*(\delta_{\mathrm{pair}})
+        = \left(\frac{C}{\sigma_{\mathrm{BI}}}\right)^{1/\delta_{\mathrm{pair}}}.
+      \]
+      Without monotonicity of the profile, the endpoint conditions remain sufficient for a crossing but are no longer
+      necessary, and uniqueness is not guaranteed.
     \end{proposition}
 
     \begin{proof}
-      Strict monotonicity of $\Phi$ (Hypothesis~\ref{hyp:H1}) implies
-      that $\sigma_{\mathrm{pair}}^{\mathrm{can}}$ is strictly decreasing
-      in $n$; under the power-law ansatz it is continuous and surjective
-      onto $(0, C n_0^{-\delta_{\mathrm{pair}}})$.
-      The intermediate value theorem then guarantees existence and
-      uniqueness of $n^*$.
-      The persistence window $[\delta_{\min}, \delta_{\max}]$ follows by
-      inverting $n^*(\delta_{\mathrm{pair}}) \in [n_0, n_1]$.
+      Let $g(n) = C n^{-\delta_{\mathrm{pair}}} - \sigma_{\mathrm{BI}}(n)$.
+      Under the power-law ansatz with $\delta_{\mathrm{pair}} > 0$ the first term is continuous and strictly
+      decreasing; with $\sigma_{\mathrm{BI}}$ continuous and non-decreasing, $g$ is continuous and strictly decreasing.
+      By the intermediate value theorem, $g$ vanishes on $[n_0, n_1]$ if and only if $g(n_0) \geq 0 \geq g(n_1)$,
+      and the zero is then unique.
+      Since $\log n_0, \log n_1 > 0$, $g(n_0) \geq 0$ is equivalent to
+      $\delta_{\mathrm{pair}} \leq \log\bigl(C/\sigma_{\mathrm{BI}}(n_0)\bigr)/\log n_0$, and $g(n_1) \leq 0$ to
+      $\delta_{\mathrm{pair}} \geq \log\bigl(C/\sigma_{\mathrm{BI}}(n_1)\bigr)/\log n_1$.
+      For a constant profile, $g(n^*) = 0$ is solved explicitly.
+      Without monotonicity, $g(n_0) \geq 0 \geq g(n_1)$ still implies a zero by continuity, but $g$ may also vanish
+      when these conditions fail.
     \end{proof}
 
     \begin{remark}[Historical numerical comparison, not an endpoint corollary]
@@ -675,8 +690,8 @@ A Dynamical Selection Criterion for the Capacity Exponent\\[0.5ex]
     \begin{openproblem}[Intrinsic derivation of $\sigma_{\mathrm{BI}}$]
       \label{op:sigma-BI}
       The central open problem of this paper is to derive
-      $\sigma_{\mathrm{BI}}$ directly from the capacity axiom [A-cap]
-      $|\partial_t \chi_v| \leq c_{\mathrm{BI}}$~\cite{Beau2026c},
+      $\sigma_{\mathrm{BI}}(n)$ directly from the capacity axiom [A-cap]
+      $|\partial_\tau \phi_v| \leq c_{\mathrm{BI}}$~\cite{Beau2026c},
       without reference to the phenomenological window
       $\beta^* \in (0.09, 0.13)$.
       This requires establishing the missing link of
@@ -734,18 +749,19 @@ A Dynamical Selection Criterion for the Capacity Exponent\\[0.5ex]
       Under Hypotheses~\ref{hyp:H1} and~\ref{hyp:H2}, the persistence
       criterion translates physical admissibility into a
       threshold-crossing condition: a fibre $\{c, q-c\}$ is projectively
-      persistent if and only if the canonical observable reaches the
-      Born--Infeld saturation level $\sigma_{\mathrm{BI}}$ within the
+      persistent if the canonical observable reaches the rank-dependent
+      saturation profile $\sigma_{\mathrm{BI}}(n)$ within the
       effective cascade window $[n_0, n_1]$ defined by the
       pre-saturation regime.
       This condition is not dynamical in the temporal sense: $n$ is a
       cascade rank, not a physical time parameter, and the criterion
       concerns the existence of a crossing rank $n^*$ rather than an
       evolution equation.
-      Under the power-law ansatz (an input for the uncorrected pair observable), the persistence
+      Under the power-law ansatz (an input for the uncorrected pair observable) and for a profile non-decreasing on
+      the window, the persistence
       condition is equivalent to
       $\delta_{\mathrm{pair}} \in [\delta_{\min}, \delta_{\max}]$, where
-      the endpoints depend on $C$, $\sigma_{\mathrm{BI}}$, $n_0$ and $n_1$.
+      the endpoints depend on $C$, $\sigma_{\mathrm{BI}}(n_0)$, $\sigma_{\mathrm{BI}}(n_1)$, $n_0$ and $n_1$.
 
       Remark~\ref{cor:delta-consistency} separates the historical numerical comparison from
       the symbolic threshold-crossing interval.
@@ -763,9 +779,10 @@ A Dynamical Selection Criterion for the Capacity Exponent\\[0.5ex]
 
       \begin{openproblem}[Intrinsic derivation of $\sigma_{\mathrm{BI}}$]
         \label{op:sigma-BI-disc}
-        The saturation threshold $\sigma_{\mathrm{BI}}$ is introduced in
-        Hypothesis~\ref{hyp:H2} as a quantity fixed by the capacity axiom
-        [A-cap] $|\partial_t \chi_v| \leq c_{\mathrm{BI}}$~\cite{Beau2026c},
+        The saturation profile $\sigma_{\mathrm{BI}}(n)$ is introduced in
+        Hypothesis~\ref{hyp:H2} as a quantity intended to be fixed by the capacity axiom
+        [A-cap] $|\partial_\tau \phi_v| \leq c_{\mathrm{BI}}$~\cite{Beau2026c}, conditionally on Hypotheses~\ref{hyp:H1}
+        and~\ref{hyp:H2} and on a second-order oscillatory sector,
         independently of the phenomenological window $[7.4, 10.6]$.
         Its explicit derivation as a function of $(c_{\mathrm{BI}}, \lambda_c,
         \lambda_{q-c})$ from the saturation envelope
@@ -819,7 +836,7 @@ A Dynamical Selection Criterion for the Capacity Exponent\\[0.5ex]
         the computable quantity is the uncorrected pair observable.
         Measuring the crossing rank $n^*$ across a range of pairs
         $(c, q-c)$ and primes $q$ provides a direct empirical estimate of
-        the effective threshold $\sigma_{\mathrm{BI}}$, and allows a direct
+        the threshold profile $\sigma_{\mathrm{BI}}(n)$ at the crossing ranks, and allows a direct
         test of whether the persistence window $[\delta_{\min},
     \delta_{\max}]$ is consistent with the historical comparison range
         $[7.4, 10.6]$ without invoking the O7 relation.
