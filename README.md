@@ -58,9 +58,9 @@ is declared physically admissible if and only if the canonical observable
 \[
 \sigma_{\mathrm{pair}}^{\mathrm{can}}(n)
 \]
-reaches a Born–Infeld saturation threshold
+reaches a rank-dependent saturation threshold profile
 \[
-\sigma_{\mathrm{BI}}
+\sigma_{\mathrm{BI}}(n)
 \]
 within the effective cascade window
 \[
@@ -72,16 +72,21 @@ Under two structural hypotheses,
 
 - **[H1]** \(\sigma_{\mathrm{pair}}^{\mathrm{can}}(n)\) is a monotone
   function of an effective fibre-level amplitude
-- **[H2]** this amplitude inherits the Born–Infeld saturation bound
+- **[H2]** this amplitude inherits the per-mode envelope
   \[
-  A_n^{\max}=\frac{c_{\mathrm{BI}}}{\sqrt{\lambda_n}}
+  A_n^{\max}=\frac{c_{\mathrm{BI}}}{\sqrt{\lambda_n}},
   \]
+  which is conditional on the capacity axiom [A-cap] of BornInfeld and on a second-order oscillatory sector
+  (under the first-order relaxation flow the rate of a mode is \(\lambda_n A_n\)); it is sufficient, not
+  necessary, and for superpositions [A-cap] bounds the sum, not each mode,
 
-the persistence condition becomes equivalent to an admissible exponent window
+the threshold \(\sigma_{\mathrm{BI}}(n)=\Phi(A_n^{\max})\) is a profile in \(n\).
+For a continuous non-decreasing profile, the persistence condition is equivalent to an exponent window
 \[
 \delta_{\mathrm{pair}} \in [\delta_{\min},\delta_{\max}]
 \]
-with endpoints determined by \(\sigma_{\mathrm{BI}}\), \(n_0\), and \(n_1\).
+with endpoints determined by \(\sigma_{\mathrm{BI}}(n_1)\), \(\sigma_{\mathrm{BI}}(n_0)\), \(n_0\), and \(n_1\)
+(possibly empty); without monotonicity the endpoint conditions are only sufficient.
 
 The contribution of O20 is therefore precise:
 
@@ -142,27 +147,27 @@ n^* \in [n_0,n_1]
 \]
 such that
 \[
-\sigma_{\mathrm{pair}}^{\mathrm{can}}(n^*)=\sigma_{\mathrm{BI}}.
+\sigma_{\mathrm{pair}}^{\mathrm{can}}(n^*)=\sigma_{\mathrm{BI}}(n^*).
 \]
 
 Under the power-law ansatz (an input for the uncorrected pair observable; O19's canonical normalisation is not established as pipeline independent)
 \[
 \sigma_{\mathrm{pair}}^{\mathrm{can}}(n)\sim C\,n^{-\delta_{\mathrm{pair}}},
 \]
-this gives
-\[
-n^*(\delta_{\mathrm{pair}})
-=
-\left(\frac{C}{\sigma_{\mathrm{BI}}}\right)^{1/\delta_{\mathrm{pair}}}
-\]
-and therefore the admissible interval
+and a continuous non-decreasing profile \(\sigma_{\mathrm{BI}}(n)\), the crossing is unique when it exists and
 \[
 \delta_{\mathrm{pair}}
 \in
 \left[
-\frac{\log(C/\sigma_{\mathrm{BI}})}{\log n_1},
-\frac{\log(C/\sigma_{\mathrm{BI}})}{\log n_0}
+\frac{\log(C/\sigma_{\mathrm{BI}}(n_1))}{\log n_1},
+\frac{\log(C/\sigma_{\mathrm{BI}}(n_0))}{\log n_0}
 \right].
+\]
+Only for a constant threshold \(\sigma_{\mathrm{BI}}\) is the crossing rank explicit,
+\[
+n^*(\delta_{\mathrm{pair}})
+=
+\left(\frac{C}{\sigma_{\mathrm{BI}}}\right)^{1/\delta_{\mathrm{pair}}}.
 \]
 
 ## 4. No derived numerical lower endpoint
@@ -181,11 +186,11 @@ The threshold, amplitude and cascade window must determine their own endpoints.
 
 The main unresolved issue is now:
 
-> derive \(\sigma_{\mathrm{BI}}\) directly from the Born–Infeld saturation
-> constraint
+> derive the profile \(\sigma_{\mathrm{BI}}(n)\) from the capacity axiom
 > \[
-> |\partial_t \chi_v|\le c_{\mathrm{BI}}
+> |\partial_\tau \varphi_v|\le c_{\mathrm{BI}}
 > \]
+> together with a supplied second-order sector,
 > without using the phenomenological window as input.
 
 This is the key problem that separates a conditionally consistent persistence
